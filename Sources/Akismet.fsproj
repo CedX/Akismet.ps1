@@ -23,7 +23,7 @@
 
 	<ItemGroup>
 		<InternalsVisibleTo Include="$(RootNamespace).Tests" />
-		<PackageReference Update="FSharp.Core" Version="11.0.101" />
+		<PackageReference Update="FSharp.Core" Version="11.0.102" />
 		<PackageReference Include="Belin.Akismet" Version="2026.12.0" />
 		<PackageReference Include="System.Management.Automation" Version="7.7.0" />
 	</ItemGroup>
